@@ -22,7 +22,7 @@ import type { StructureResolver } from "sanity/structure";
  */
 export const structure: StructureResolver = (S) =>
   S.list()
-    .title("The Swag Desk")
+    .title("Corporate Specialties")
     .items([
       /* ---- Writing ------------------------------------------------------ */
       S.listItem()

@@ -1,4 +1,4 @@
-# The Swag Desk — Studio and blog
+# Corporate Specialties — Studio and blog
 
 **The Studio is live: https://corpspecblog.sanity.studio**
 
@@ -121,7 +121,7 @@ Success! Studio deployed to https://corpspecblog.sanity.studio
 ```
 
 **Open that URL.** Log in with GitHub. You'll land in a Studio titled
-*The Swag Desk*, with a left-hand structure of:
+*Corporate Specialties*, with a left-hand structure of:
 
 ```
 Posts ──┬─ All posts          (5)

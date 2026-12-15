@@ -2,9 +2,6 @@
 /*
  * Component Spec §3.11 — Masthead.
  *
- * PLACEHOLDER (§6): the "CS" monogram lockup is a type-set stand-in for the
- * real logo asset — swap for the supplied SVG.
- *
  * PLACEHOLDER (§6): the search field is a visual stand-in with no behaviour
  * specced. "Either wire it to storefront search or remove it — a dead search
  * field is worse than none." It is rendered here as a real GET form pointed at
@@ -16,11 +13,20 @@ import { SITE } from "../lib/site";
 <header class="masthead">
   <div class="container masthead__inner">
     <a class="masthead__logo" href={SITE.blogBase} aria-label={`${SITE.organisation} — ${SITE.hubName}`}>
-      <span class="masthead__mark" aria-hidden="true">CS</span>
-      <span class="masthead__wordmark" aria-hidden="true">
-        <span class="masthead__word-1">Corporate</span>
-        <span class="masthead__word-2">specialties</span>
-      </span>
+      {/*
+        Decorative: the anchor above carries the accessible name, so an alt here
+        would have a screen reader announce the brand twice. width/height are the
+        asset's intrinsic size — the CSS resizes it, but the attributes still
+        reserve the right box so nothing shifts as it loads.
+      */}
+      <img
+        class="masthead__logo-img"
+        src="/logo-corporate-specialties.png"
+        alt=""
+        width="634"
+        height="160"
+        decoding="async"
+      />
     </a>
 
     <span class="masthead__hub">{SITE.hubName}</span>
@@ -57,41 +63,16 @@ import { SITE } from "../lib/site";
 
   .masthead__logo {
     display: flex;
-    align-items: baseline;
-    gap: 7px;
+    align-items: center;
     flex-shrink: 0;
     text-decoration: none;
   }
 
-  .masthead__mark {
-    font-family: var(--font-serif);
-    font-size: 26px;
-    font-weight: 700;
-    color: var(--accent);
-    line-height: 1;
-  }
-
-  .masthead__wordmark {
-    display: flex;
-    flex-direction: column;
-    line-height: 1;
-  }
-
-  .masthead__word-1 {
-    font-family: var(--font-sans);
-    font-weight: 900;
-    font-size: 13px;
-    letter-spacing: 0.06em;
-    color: var(--brand-green);
-    text-transform: uppercase;
-  }
-
-  .masthead__word-2 {
-    font-family: var(--font-serif);
-    font-style: italic;
-    font-size: 15px;
-    color: var(--accent);
-    margin-top: 1px;
+  /* Height drives the lockup; width follows, keeping the 634:160 ratio. */
+  .masthead__logo-img {
+    display: block;
+    height: 40px;
+    width: auto;
   }
 
   .masthead__hub {
@@ -151,6 +132,10 @@ import { SITE } from "../lib/site";
    * the search field expanded.
    */
   @media (max-width: 599px) {
+    .masthead__logo-img {
+      height: 32px;
+    }
+
     .masthead__hub {
       display: none;
     }

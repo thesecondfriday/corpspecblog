@@ -1,4 +1,4 @@
-# The Swag Desk — implementation notes
+# Corporate Specialties — implementation notes
 
 Astro front end built from `project/Component Spec.dc.html` (v1.0, Aug 2026),
 with `project/Swag Content Hub.dc.html` as the visual reference.

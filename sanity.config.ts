@@ -11,7 +11,7 @@ import { structure } from "./src/sanity/structure";
  */
 export default defineConfig({
   name: "default",
-  title: "The Swag Desk",
+  title: "Corporate Specialties",
 
   // Same reasoning as sanity.cli.ts: public identifiers, defaulted so a Studio
   // build never fails on a missing env var.

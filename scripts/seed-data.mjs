@@ -397,7 +397,7 @@ export const posts = [
         heading: "One idea, every other Tuesday",
         body: "Booth tactics, lead-time warnings and the occasional product worth knowing about.",
         proofLine: "Read by 9,400 buyers",
-        listId: "swag-desk-weekly",
+        listId: "corporate-specialties-newsletter",
       }),
     ],
   },

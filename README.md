@@ -1,4 +1,4 @@
-# The Swag Desk
+# Corporate Specialties blog
 
 Content hub for Corporate Specialties — an education-first blog for B2B swag
 buyers. Astro front end, Sanity CMS.

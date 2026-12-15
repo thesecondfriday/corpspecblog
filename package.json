@@ -1,9 +1,9 @@
 {
-  "name": "swag-desk-content-hub",
+  "name": "corporate-specialties-blog",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "The Swag Desk \u2014 Corporate Specialties content hub. Astro front end built to Component Spec v1.0.",
+  "description": "Corporate Specialties blog. Astro front end built to Component Spec v1.0.",
   "engines": {
     "node": ">=22.20.0"
   },

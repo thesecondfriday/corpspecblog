@@ -57,9 +57,17 @@ const {
   ogImage,
 } = Astro.props;
 
+/*
+ * The hub name is appended exactly once. The blog index passes the hub name AS
+ * its title, so without the second branch the tag reads "Blog · Blog —
+ * Corporate Specialties"; paged variants ("Blog — Page 2") need the same
+ * treatment.
+ */
 const fullTitle = title.includes(SITE.organisation)
   ? title
-  : `${title} · ${SITE.hubName} — ${SITE.organisation}`;
+  : title === SITE.hubName || title.startsWith(`${SITE.hubName} `)
+    ? `${title} — ${SITE.organisation}`
+    : `${title} · ${SITE.hubName} — ${SITE.organisation}`;
 ---
 
 <!doctype html>

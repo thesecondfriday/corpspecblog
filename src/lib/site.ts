@@ -18,7 +18,7 @@ export const SITE = {
   /** Used for absolute URLs in structured data. */
   origin: "https://corporatespecialties.com",
   organisation: "Corporate Specialties",
-  hubName: "The Swag Desk",
+  hubName: "Blog",
   blogBase: "/blog",
   /** §3.10 — the primary action for the whole hub. */
   strategistHref: "/quote",
